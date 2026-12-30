@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "tw.wordgate",
+    "sha256_cert_fingerprints": ["8F:33:F4:D6:0C:79:8B:4A:9D:7B:F2:10:D5:1C:0D:58:9F:75:25:E5:FE:CF:BD:82:C9:E6:FC:1E:E0:96:C3:8A"]
+  }
+}]
